@@ -102,9 +102,9 @@ CITIES = [
 
 ## Author
 
-Ivy Fiecas-Borjal — Associate Consultant, Data & AI
+Ivy Fiecas-Borjal
 
-[ifiecas.com](https://ifiecas.com) · [Substack](https://substack.com/@ifiecas)
+[ifiecas.com](https://ifiecas.com)
 
 ---
 
